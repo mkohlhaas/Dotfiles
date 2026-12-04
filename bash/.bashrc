@@ -187,3 +187,5 @@ fi
 
 # iris autocomplete (https://aur.archlinux.org/packages/iris-autocomplete)
 # eval "$(iris init bash)"
+
+source ~/.local/share/bash-completion/completions/ent
